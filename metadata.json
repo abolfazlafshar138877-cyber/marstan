@@ -1,0 +1,6 @@
+{
+  "name": "مارستان",
+  "description": "بازی مارستان - بازی مهیج مار در سبک کلاسیک اسلیتر با گرافیک روان، پوسته‌های متنوع و رابط کاربری کاملاً فارسی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
